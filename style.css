@@ -1059,3 +1059,69 @@ a:focus-visible, button:focus-visible, .faq-question:focus-visible {
 .professional-note strong {font-size:.98rem}
 .professional-note p {font-size:.85rem;line-height:1.4;margin:3px 0}
 .professional-note a {font-size:.85rem}
+
+/* Refinamento visual e editorial */
+#inicio {padding:64px 0 64px}
+.hero-grid {grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px}
+.hero-left {gap:20px}
+.hero-h1 {font-size:clamp(2.35rem,4vw,3rem);line-height:1.16;max-width:620px;text-wrap:balance}
+.hero-sub {max-width:560px;font-size:1.05rem}
+.hero-photo {width:100%;max-width:340px;aspect-ratio:4/5;height:auto}
+.hero-buttons .btn {justify-content:center;min-height:48px}
+.hero-trust {margin:0;gap:14px}
+#atendimento,#sobre,#instagram,#contato {padding:76px 0}
+.atendimento-header {margin-bottom:32px}
+.cards-grid {margin-bottom:0;gap:20px}
+.service-card {gap:12px;padding:26px}
+.card-desc {font-size:1rem;line-height:1.6}
+.service-card .card-contact {margin-top:4px}
+.service-card .detail-link {margin-top:0;color:var(--text-mid);font-weight:500;text-decoration:underline;text-underline-offset:4px}
+.sobre-grid {grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:52px;align-items:center}
+.sobre-photo {aspect-ratio:5/4}
+.formacao-card {position:static;right:auto;bottom:auto;margin-top:14px;box-shadow:none;border:1px solid var(--cream-dark);padding:18px}
+.formacao-card li {font-size:.9rem}
+.about-link {margin-top:22px}
+.approach-section {padding:60px 0 76px;background:var(--cream-light)}
+.approach-section .pathway {margin:0 auto 36px;background:white;max-width:810px;padding:30px}
+.pathway h2 {font-family:"Playfair Display",serif;font-size:clamp(1.55rem,2.4vw,2rem);margin:6px 0 12px}
+.pathway p {margin-top:8px;line-height:1.6}
+.faq-section {max-width:810px}
+.editorial-card img {display:block;width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:10px;margin-bottom:16px}
+.landing {padding-top:88px}
+.landing .breadcrumb {max-width:810px;margin:0 auto 26px}
+.landing-hero {gap:36px}
+.landing-body {max-width:810px}
+.landing-body h1,.landing-body h2 {text-wrap:balance}
+.landing-cta {padding:28px}
+.nav-links {gap:24px}
+.footer-bottom p {color:rgba(245,237,224,.7)}
+@media(max-width:1099px) {
+ .nav-links,.nav-cta {display:none}
+ .hamburger {display:flex}
+}
+@media(max-width:767px) {
+ .container {padding:0 20px}
+ #inicio {padding:42px 0 48px}
+ .hero-grid,.sobre-grid {grid-template-columns:1fr;gap:28px}
+ .hero-h1 {font-size:clamp(2.1rem,8vw,2.7rem);text-wrap:balance}
+ .hero-left {gap:16px}
+ .hero-buttons {display:grid;grid-template-columns:1fr;gap:10px}
+ .hero-buttons .btn {width:100%;white-space:normal}
+ .hero-photo {max-width:320px;aspect-ratio:4/5}
+ .hero-right {justify-content:center}
+ .hero-trust {gap:10px}
+ #atendimento,#sobre,#instagram,#contato {padding:48px 0}
+ .cards-grid {gap:14px}
+ .service-card {padding:22px}
+ .sobre-photo-wrap {margin-bottom:0}
+ .sobre-photo {aspect-ratio:5/4}
+ .approach-section {padding:40px 0 48px}
+ .approach-section .pathway {padding:22px;margin-bottom:28px}
+ .landing {padding:58px 0 36px}
+ .landing .breadcrumb {margin-bottom:16px}
+ .landing-hero {gap:20px}
+ .landing-photo {max-width:100%;width:100%;max-height:390px}
+ .landing-cta {padding:20px}
+ .social-post-list {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .footer-grid > :last-child {grid-column:auto}
+}
