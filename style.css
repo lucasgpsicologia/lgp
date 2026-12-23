@@ -921,3 +921,39 @@
         gap: 16px;
       }
     }
+
+/* Contato e formação */
+.card-contact {
+  display: block;
+  margin-top: 14px;
+  color: var(--brown);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.mobile-contact { display: none; }
+a:focus-visible, button:focus-visible, .faq-question:focus-visible {
+  outline: 3px solid #a45c37;
+  outline-offset: 4px;
+}
+@media (max-width: 767px) {
+  body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
+  .mobile-contact {
+    display: flex;
+    position: fixed;
+    z-index: 20;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    justify-content: center;
+    align-items: center;
+    min-height: 60px;
+    padding: 8px 16px calc(8px + env(safe-area-inset-bottom, 0px));
+    background: #2c1810;
+    color: #fff5e8;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 -2px 12px rgba(44,24,16,.18);
+  }
+  .formacao-card { position: static; margin-top: 12px; }
+}
