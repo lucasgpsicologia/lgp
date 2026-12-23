@@ -1004,3 +1004,24 @@ a:focus-visible, button:focus-visible, .faq-question:focus-visible {
  .mobile-contact {z-index:90}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{transition:none}}
+
+/* Orientação de urgência no rodapé */
+.footer-bottom .crisis-notice, .sub-footer .crisis-notice {
+  color: var(--cream-light);
+  font-size: .92rem;
+  line-height: 1.6;
+  max-width: 760px;
+  margin: 12px auto 0;
+  text-align: center;
+}
+.crisis-notice a {font-weight: 700; text-decoration: underline; text-underline-offset: 3px}
+.sub-footer .copyright {margin-top: 20px;color: var(--cream-light);text-align:center}
+
+.social-posts {max-width:840px;margin:40px auto 24px;text-align:center}
+.social-posts h3 {font-family:"Playfair Display",serif;font-size:1.55rem}
+.social-posts p {color:var(--text-mid);margin:6px 0 18px}
+.social-post-list {display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.social-post-list a {display:block;background:var(--white);border:1px solid var(--cream-dark);border-radius:12px;padding:18px 10px;font-weight:700;color:var(--text-dark)}
+.social-post-list a:hover {border-color:var(--brown)}
+.social-post-list small {display:block;font-weight:400;color:var(--brown);font-size:.86rem;margin-top:4px}
+@media(max-width:767px){.social-post-list{grid-template-columns:repeat(2,1fr)}}
